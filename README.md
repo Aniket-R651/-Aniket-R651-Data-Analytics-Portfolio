@@ -1,9 +1,15 @@
 # -Aniket-R651-Data-Analytics-Portfolio
 This portfolio showcases my practical projects and skills in data analytics, business intelligence, data visualization, and reporting. It includes projects developed using Power BI, Tableau, SQL, Microsoft Excel, and Python.
+
+
 # 👨‍💻 Aniket Rathod - Data Analytics Portfolio
 
 Hi there! I'm **Aniket Rathod**, an aspiring Data Analyst with a Bachelor of Computer Applications (BCA) degree. I am currently building my skills in data analytics and enjoy working with data to find useful insights and present them through clear, interactive dashboards.
+Welcome to my Data Analytics Portfolio! I am an aspiring Data Analyst passionate about transforming raw data into meaningful insights that support business decision-making.
 
+This portfolio showcases my practical projects and skills in data analytics, business intelligence, data visualization, and reporting. It includes projects developed using Power BI, Tableau, SQL, Microsoft Excel, and Python.
+
+Through these projects, I demonstrate my ability to collect, clean, transform, analyze, and visualize data to identify trends, patterns, and business opportunities.
 ---
 
 ## 🧠 Skills & Technologies
@@ -52,9 +58,9 @@ Add your completed projects here. The examples below are placeholders—replace 
 ## 📬 Let's Connect!
 
 - **Name**: Aniket Rathod
-- **LinkedIn**: [Add your LinkedIn profile URL](https://www.linkedin.com/in/aniket-rathod-4b879732b?utm_source=share_via&utm_content=profile&utm_medium=member_android  )<br>
-- **GitHub**: [Add your GitHub profile URL](https://github.com/Aniket-R651)<br>
-- **Email**: [Add your professional email](aniketrathod9857@gmail.com)
+- **LinkedIn**: [LinkedIn profile](https://www.linkedin.com/in/aniket-rathod-4b879732b?utm_source=share_via&utm_content=profile&utm_medium=member_android  )<br>
+- **GitHub**: [GitHub profile](https://github.com/Aniket-R651)<br>
+- **Email**: [email](aniketrathod9857@gmail.com)
 
 ---
 
